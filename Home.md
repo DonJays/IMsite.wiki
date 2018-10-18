@@ -17,3 +17,10 @@ https://web-host.eu-gb.mybluemix.net/
 ## Best Practices
 1. Read instruction patently
 2. Try and Try and Try   
+
+
+## Technology
+1. index.html
+2. onclick=" on <div> tag
+3. Open in new tab target="_blank"
+4. JSON file - for node package installation
