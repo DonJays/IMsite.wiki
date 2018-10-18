@@ -40,4 +40,5 @@ https://web-host.eu-gb.mybluemix.net/
 5. 10 mins for Demo
 6. 1 Hour to add new 2 resources
 7. 4 hours to replicate same as window for contact
-7. Git
+7. 1 Hour on Git documentation Issues/Projects/Wiki 
+8. 30 Mins on exploring Git GUI - Git Electrons and Spacetree from Atlassian 
