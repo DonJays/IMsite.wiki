@@ -1,4 +1,4 @@
-# Welcome to the IBM | Marriott Site wiki!
+# Welcome to the I | M Site wiki!
 
 ## Hosted Link
 https://web-host.eu-gb.mybluemix.net/
