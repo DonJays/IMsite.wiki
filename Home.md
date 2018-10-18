@@ -14,6 +14,6 @@ https://web-host.eu-gb.mybluemix.net/
 7. Revisited Git practice : push from local to remote using GIT bash
 8. Spent more time on TRIAL and ERROR mechanism 
 
-##Best Practices
+## Best Practices
 1. Read instruction patently
 2. Try and Try and Try   
