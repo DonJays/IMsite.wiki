@@ -19,6 +19,7 @@ https://web-host.eu-gb.mybluemix.net/
 1. Read instruction patently
 2. Try and Try and Try   
 3. Leveraged Git tools like Issues/Projects/Wik for documentation though it is public to view 
+4. Leveraged "Open this in Github Desktop" option to replicate -- for commit 
 
 
 ## Technology/Process
